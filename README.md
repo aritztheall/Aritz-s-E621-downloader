@@ -2,7 +2,9 @@
 
 # Aritz's secret :3
 (any issues or doubts, DM aritz_theal on discord)
+
 (algun problema o duda, MD a aritz_theal en discord)
+
 [English](#english) | [Español](#español)
 
 ---
